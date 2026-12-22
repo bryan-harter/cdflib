@@ -208,7 +208,7 @@ def test_istp_stack_plot_still_requires_labl_ptr_2():
         | {
             "VAR_TYPE": "data",
             "DISPLAY_TYPE": "stack_plot",
-            "LABL_PTR_1": "direction_label",
+            "LABLAXIS": "test",
             "DEPEND_0": "epoch",
             "DEPEND_1": "direction",
             "DEPEND_2": "direction_2",
