@@ -230,7 +230,7 @@ def test_istp_stack_plot_still_requires_labl_ptr_2():
         attrs=sample_global_attributes,
     )
 
-    with pytest.raises(ISTPError):
+    with pytest.raises(ISTPError, match=r"LABL_PTR_2 attribute is required for variable data"):
         xarray_to_cdf(ds, "hello.cdf", auto_fix_depends=False, terminate_on_warning=True)
 
     if os.path.exists("hello.cdf"):
